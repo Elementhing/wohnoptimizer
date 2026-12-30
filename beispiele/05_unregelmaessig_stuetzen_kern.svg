@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="26000mm" height="16000mm" viewBox="0 0 2600 1600">
+<path id="umriss" fill="none" stroke="black" d="M0 0 H1800 L2600 400 V1600 H1500 V1350 H1000 V1600 H0 Z"/>
+<rect id="stuetze1" x="500" y="700" width="30" height="30"/><rect id="stuetze2" x="1100" y="700" width="30" height="30"/><rect id="stuetze3" x="1900" y="700" width="30" height="30"/>
+<rect id="kern" x="1200" y="40" width="300" height="500" fill="none" stroke="black"/>
+</svg>
